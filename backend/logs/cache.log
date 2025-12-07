@@ -1,0 +1,7 @@
+INFO 2025-12-07 07:20:23,186 cache 17192 38164 Invalidated product cache
+DEBUG 2025-12-07 07:20:23,288 cache 17192 38164 Cache SET: demo:expensive:operation (timeout: 300s)
+DEBUG 2025-12-07 07:20:23,288 cache 17192 38164 Cache HIT: demo:expensive:operation
+INFO 2025-12-07 07:20:36,884 cache 21380 14148 Invalidated product cache
+DEBUG 2025-12-07 07:20:36,988 cache 21380 14148 Cache SET: demo:expensive:operation (timeout: 300s)
+DEBUG 2025-12-07 07:20:36,988 cache 21380 14148 Cache HIT: demo:expensive:operation
+DEBUG 2025-12-07 07:26:08,641 cache 21440 13520 Cache SET: shop:products:all (timeout: 3600s)

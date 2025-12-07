@@ -1,0 +1,65 @@
+INFO 2025-12-07 07:19:32,418 autoreload 33284 9632 Watching for file changes with StatReloader
+INFO 2025-12-07 07:20:51,921 autoreload 33284 9632 C:\Users\nefise\Desktop\shopx_full 2\backend\orders\views.py changed, reloading.
+INFO 2025-12-07 07:20:53,037 autoreload 38020 29532 Watching for file changes with StatReloader
+INFO 2025-12-07 07:20:53,037 autoreload 21440 26408 Watching for file changes with StatReloader
+INFO 2025-12-07 07:24:50,342 autoreload 33760 10804 Watching for file changes with StatReloader
+WARNING 2025-12-07 07:25:37,043 log 21440 13520 Unauthorized: /api/cart/
+WARNING 2025-12-07 07:25:37,045 basehttp 21440 13520 "GET /api/cart/ HTTP/1.1" 401 183
+WARNING 2025-12-07 07:25:39,660 log 21440 13520 Unauthorized: /api/products/
+WARNING 2025-12-07 07:25:39,661 basehttp 21440 13520 "GET /api/products/ HTTP/1.1" 401 183
+INFO 2025-12-07 07:26:08,607 basehttp 21440 13520 "POST /api/auth/token/ HTTP/1.1" 200 483
+INFO 2025-12-07 07:26:08,645 basehttp 21440 13520 "GET /api/products/ HTTP/1.1" 200 306
+INFO 2025-12-07 07:33:26,990 autoreload 21440 26408 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:27,123 autoreload 38020 29532 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:27,567 autoreload 33760 10804 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:28,630 autoreload 27444 33284 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:28,719 autoreload 20320 29224 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:29,193 autoreload 38420 27824 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:35,494 autoreload 38420 27824 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:36,152 autoreload 27444 33284 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:36,241 autoreload 20320 29224 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:37,073 autoreload 36344 30504 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:37,783 autoreload 36916 37820 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:37,927 autoreload 44528 43088 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:41,110 autoreload 36344 30504 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:41,899 autoreload 36916 37820 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:42,023 autoreload 44528 43088 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:33:42,635 autoreload 32020 42780 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:43,501 autoreload 42608 35820 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:43,614 autoreload 29268 26912 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:47,475 autoreload 42608 35820 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:47,525 autoreload 29268 26912 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:47,651 autoreload 32020 42780 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:49,075 autoreload 43020 13080 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:49,151 autoreload 40788 9504 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:49,269 autoreload 28504 18772 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:53,158 autoreload 43020 13080 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:53,170 autoreload 40788 9504 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:53,274 autoreload 28504 18772 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:33:54,749 autoreload 34400 36960 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:54,786 autoreload 37556 13236 Watching for file changes with StatReloader
+INFO 2025-12-07 07:33:54,868 autoreload 21708 26272 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:01,197 autoreload 34400 36960 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache_views.py changed, reloading.
+INFO 2025-12-07 07:34:01,209 autoreload 37556 13236 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache_views.py changed, reloading.
+INFO 2025-12-07 07:34:01,279 autoreload 21708 26272 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache_views.py changed, reloading.
+INFO 2025-12-07 07:34:02,874 autoreload 37612 34928 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:02,882 autoreload 29216 14620 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:02,965 autoreload 44248 32520 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:05,908 autoreload 29216 14620 C:\Users\nefise\Desktop\shopx_full 2\backend\catalog\views.py changed, reloading.
+INFO 2025-12-07 07:34:05,918 autoreload 37612 34928 C:\Users\nefise\Desktop\shopx_full 2\backend\catalog\views.py changed, reloading.
+INFO 2025-12-07 07:34:05,966 autoreload 44248 32520 C:\Users\nefise\Desktop\shopx_full 2\backend\catalog\views.py changed, reloading.
+INFO 2025-12-07 07:34:07,492 autoreload 18732 35576 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:07,494 autoreload 11628 25524 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:07,547 autoreload 44572 23936 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:12,728 autoreload 18732 35576 C:\Users\nefise\Desktop\shopx_full 2\backend\orders\views.py changed, reloading.
+INFO 2025-12-07 07:34:12,805 autoreload 11628 25524 C:\Users\nefise\Desktop\shopx_full 2\backend\orders\views.py changed, reloading.
+INFO 2025-12-07 07:34:12,846 autoreload 44572 23936 C:\Users\nefise\Desktop\shopx_full 2\backend\orders\views.py changed, reloading.
+INFO 2025-12-07 07:34:14,595 autoreload 38916 4676 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:14,713 autoreload 38372 43104 Watching for file changes with StatReloader
+INFO 2025-12-07 07:34:14,730 autoreload 26524 36320 Watching for file changes with StatReloader
+INFO 2025-12-07 07:36:34,772 autoreload 26524 36320 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:36:34,953 autoreload 38372 43104 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\middleware.py changed, reloading.
+INFO 2025-12-07 07:36:34,974 autoreload 38916 4676 C:\Users\nefise\Desktop\shopx_full 2\backend\shopx\cache.py changed, reloading.
+INFO 2025-12-07 07:36:35,832 autoreload 32808 24976 Watching for file changes with StatReloader
+INFO 2025-12-07 07:36:36,008 autoreload 39700 18828 Watching for file changes with StatReloader
+INFO 2025-12-07 07:36:36,018 autoreload 4088 44796 Watching for file changes with StatReloader

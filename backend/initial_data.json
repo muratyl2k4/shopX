@@ -1,0 +1,38 @@
+[
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+      "name": "Electronics"
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": {
+      "name": "Books"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "name": "Wireless Earbuds",
+      "description": "Compact earbuds with strong bass.",
+      "price": "149.90",
+      "stock": 25
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "name": "Clean Code (Book)",
+      "description": "Classic software craftsmanship book.",
+      "price": "39.90",
+      "stock": 40
+    }
+  }
+]
